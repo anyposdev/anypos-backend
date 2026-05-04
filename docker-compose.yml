@@ -1,0 +1,35 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: ./Dockerfile.dev
+    container_name: anypos-api
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      # Override for Docker Compose networking only
+      DB_HOST: postgres
+    volumes:
+      - .:/app
+    depends_on:
+      - postgres
+    command: ["air", "-c", ".air.toml"]
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: anypos-postgres
+    environment:
+      - POSTGRES_USER=anypos
+      - POSTGRES_PASSWORD=anypos
+      - POSTGRES_DB=anypos
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

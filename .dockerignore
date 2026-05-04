@@ -1,0 +1,47 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+LICENSE
+
+# Development files
+.env
+.env.*
+.envrc
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+*.tmp
+*.log
+
+# Test files
+*_test.go
+/coverage.out
+/coverage.html
+
+# Local data (for dev only)
+/postgres_data/
+
+# Air hot reload
+.air.toml
+Dockerfile.dev
+
+# Binaries (if built locally)
+bin/
+dist/
+
+# Scripts that shouldn't be in image
+scripts/migrate.sh  # Use migrate CLI directly in prod
