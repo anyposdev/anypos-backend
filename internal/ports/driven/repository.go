@@ -2,7 +2,8 @@ package driven
 
 import (
 	"context"
-	"github.com/anypos/backend/internal/domain"
+
+	"github.com/anyposdev/anypos-backend/internal/domain"
 )
 
 type TodoRepository interface {

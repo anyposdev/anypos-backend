@@ -4,16 +4,16 @@ import (
 	"log"
 	"strconv"
 
-	"github.com/anypos/backend/config"
-	httpadapter "github.com/anypos/backend/internal/adapters/http"
-	"github.com/anypos/backend/internal/adapters/http/handler"
-	httpmiddleware "github.com/anypos/backend/internal/adapters/http/middleware"
-	gormrepo "github.com/anypos/backend/internal/adapters/persistence/gorm"
-	"github.com/anypos/backend/internal/application/todo"
+	"github.com/anyposdev/anypos-backend/config"
+	httpadapter "github.com/anyposdev/anypos-backend/internal/adapters/http"
+	"github.com/anyposdev/anypos-backend/internal/adapters/http/handler"
+	httpmiddleware "github.com/anyposdev/anypos-backend/internal/adapters/http/middleware"
+	gormrepo "github.com/anyposdev/anypos-backend/internal/adapters/persistence/gorm"
+	"github.com/anyposdev/anypos-backend/internal/application/todo"
 	"github.com/labstack/echo/v4"
 	"go.uber.org/zap"
-	gormdb "gorm.io/gorm"
 	"gorm.io/driver/postgres"
+	gormdb "gorm.io/gorm"
 )
 
 func main() {

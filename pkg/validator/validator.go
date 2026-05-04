@@ -1,8 +1,9 @@
 package validator
 
 import (
+	"github.com/anyposdev/anypos-backend/pkg/errors"
+
 	"github.com/go-playground/validator/v10"
-	"github.com/anypos/backend/pkg/errors"
 )
 
 var validate = validator.New()

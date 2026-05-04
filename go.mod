@@ -1,4 +1,4 @@
-module github.com/anypos/backend
+module github.com/anyposdev/anypos-backend
 
 go 1.25.0
 

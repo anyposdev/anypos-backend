@@ -2,10 +2,12 @@ package gorm
 
 import (
 	"context"
-	"github.com/anypos/backend/internal/adapters/persistence/model"
-	"github.com/anypos/backend/internal/domain"
-	"github.com/anypos/backend/internal/ports/driven"
-	"github.com/anypos/backend/pkg/errors"
+
+	"github.com/anyposdev/anypos-backend/internal/adapters/persistence/model"
+	"github.com/anyposdev/anypos-backend/internal/domain"
+	"github.com/anyposdev/anypos-backend/internal/ports/driven"
+	"github.com/anyposdev/anypos-backend/pkg/errors"
+
 	"gorm.io/gorm"
 )
 

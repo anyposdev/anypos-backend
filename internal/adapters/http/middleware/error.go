@@ -3,7 +3,8 @@ package middleware
 import (
 	"net/http"
 
-	"github.com/anypos/backend/pkg/errors"
+	"github.com/anyposdev/anypos-backend/pkg/errors"
+
 	"github.com/labstack/echo/v4"
 	"go.uber.org/zap"
 )

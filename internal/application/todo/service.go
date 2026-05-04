@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/anypos/backend/internal/domain"
-	"github.com/anypos/backend/internal/ports/driven"
+	"github.com/anyposdev/anypos-backend/internal/domain"
+	"github.com/anyposdev/anypos-backend/internal/ports/driven"
 )
 
 type Service struct {
